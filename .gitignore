@@ -1,0 +1,17 @@
+# Gobble Dash — local build and test outputs, never part of the entry.
+out/
+out-*/
+node_modules/
+.DS_Store
+Thumbs.db
+# Editor and OS droppings.
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+# Playwright / browser test artefacts, if a local run leaves any.
+test-results/
+playwright-report/
+*.png
+!screenshots/*.jpg
